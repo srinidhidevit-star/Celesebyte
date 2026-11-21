@@ -18,9 +18,9 @@
     justify-content: center;
 }
 
-.contact-image{
+.contact-image img{
     background-color: white;
-    border-radius: 30px;
+    border-radius: 30px; 
 }
 
 .touch{

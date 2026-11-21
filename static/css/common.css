@@ -23,6 +23,11 @@
     margin-left: 5%;
 }
 
+.nav-logo h1 span{
+    background-color: rgb(21, 104, 194);
+    color: white;
+    border-radius: 10px;
+}
 .nav-items {
     list-style: none;
     display: flex;
