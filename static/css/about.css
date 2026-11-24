@@ -352,3 +352,199 @@
     justify-content: center;
     line-height: 36px;
 }
+
+
+/* =========================================
+   ABOUT PAGE - MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 767px) {
+
+    /* SECTION 1 - ABOUT US
+       Image and content one below another
+    */
+    .about-sec1 {
+        padding: 100px 5% 40px;
+    }
+
+    .what-we-are {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+        width: 100%;
+    }
+
+    .about-content,
+    .about-image {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .about-content h1 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .about-content p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .about-content p br {
+        display: none;
+    }
+
+    .about-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+
+    /* SECTION 2 - ENGINEER-LED IT
+       Text and mission card one below another
+    */
+    .about-sec2 {
+        padding: 40px 5%;
+    }
+
+    .about-sec2-whole {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+        width: 100%;
+    }
+
+    .normal-content,
+    .color-content {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .normal-content h3 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    .about-sec2-p,
+    .about-sec2-p2 {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .about-sec2-p br,
+    .about-sec2-p2 br,
+    .color-content-p br {
+        display: none;
+    }
+
+    .list-items {
+        grid-template-columns: 1fr;
+        row-gap: 12px;
+    }
+
+    .color-content {
+        margin-top: 0;
+        margin-bottom: 0;
+        padding: 25px;
+    }
+
+
+    /* SECTION 3 - STATISTICS
+       2 columns x 2 rows
+    */
+    .about-sec3 {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .about-sec3-whole {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 15px;
+        row-gap: 30px;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .sec3-items {
+        width: 100%;
+        text-align: center;
+    }
+
+    .sec3-items h1 {
+        font-size: 24px;
+    }
+
+    .sec3-items p {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+
+    /* SECTION 4 - CENTERED CONTENT */
+    .about-sec4 {
+        padding: 45px 5%;
+    }
+
+    .about-sec4-whole {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .about-sec4-whole h3 {
+        font-size: 21px;
+        line-height: 1.4;
+    }
+
+    .about-sec4-whole p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .about-sec4-whole p br {
+        display: none;
+    }
+
+
+    /* SECTION 5 - CTA
+       All text centered
+    */
+    .about-sec5 {
+        padding: 40px 5%;
+    }
+
+    .about-sec5-whole {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding-left: 0;
+        padding-right: 0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .about-sec5-whole h1 {
+        font-size: 24px;
+        line-height: 1.4;
+        text-align: center;
+    }
+
+    .about-sec5-whole p {
+        font-size: 14px;
+        line-height: 1.6;
+        text-align: center;
+    }
+
+    .about-sec5-whole p br {
+        display: none;
+    }
+
+    .about-sec5-whole a {
+        align-self: center;
+        text-align: center;
+    }
+}
