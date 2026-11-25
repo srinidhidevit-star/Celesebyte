@@ -353,7 +353,229 @@
     line-height: 36px;
 }
 
+/* =========================================
+   ABOUT PAGE - TABLET RESPONSIVENESS
+   768px to 1024px
+========================================= */
 
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+
+    /* SECTION 1 - ABOUT US */
+
+    .about-sec1 {
+        padding: 120px 5% 55px;
+    }
+
+    .what-we-are {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 35px;
+    }
+
+    .about-content {
+        width: 100%;
+        align-items: flex-start;
+    }
+
+    .about-us {
+        align-items: center;
+        justify-content: flex-start;
+    }
+
+    .about-content h1 {
+        font-size: 42px;
+        line-height: 1.2;
+    }
+
+    .about-content p {
+        font-size: 17px;
+        line-height: 26px;
+    }
+
+    .about-content p br {
+        display: none;
+    }
+
+    .about-image {
+        width: 100%;
+        max-width: 550px;
+        margin: 0 auto;
+        overflow: hidden;
+    }
+
+    .about-image img {
+        display: block;
+        width: 100%;
+        max-width: 550px;
+        height: auto;
+    }
+
+
+    /* SECTION 2 - ENGINEER-LED IT */
+
+    .about-sec2 {
+        padding: 55px 5%;
+    }
+
+    .about-sec2-whole {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .normal-content {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .normal-content h3 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .about-sec2-p,
+    .about-sec2-p2 {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    .about-sec2-p br,
+    .about-sec2-p2 br,
+    .color-content-p br {
+        display: none;
+    }
+
+    .list-items {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 25px;
+        row-gap: 12px;
+    }
+
+    .color-content {
+        width: 100%;
+        box-sizing: border-box;
+        margin-top: 0;
+        margin-bottom: 0;
+        padding: 35px;
+    }
+
+    .color-content h3 {
+        font-size: 25px;
+    }
+
+    .color-content-p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+
+    /* SECTION 3 - STATISTICS */
+
+    .about-sec3 {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .about-sec3-whole {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 25px;
+        row-gap: 35px;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .sec3-items {
+        text-align: center;
+    }
+
+    .sec3-icons {
+        font-size: 30px;
+    }
+
+    .sec3-items h1 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .sec3-items p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+
+    /* SECTION 4 - CERTIFIED PROFESSIONALS */
+
+    .about-sec4 {
+        padding: 55px 5%;
+    }
+
+    .about-sec4-whole {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .about-sec4-whole h3 {
+        font-size: 25px;
+        line-height: 1.4;
+    }
+
+    .about-sec4-whole p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    .about-sec4-whole p br {
+        display: none;
+    }
+
+
+    /* SECTION 5 - CTA */
+
+    .about-sec5 {
+        padding: 50px 5%;
+    }
+
+    .about-sec5-whole {
+        padding-left: 0;
+        padding-right: 0;
+        text-align: center;
+        align-items: center;
+    }
+
+    .about-sec5-whole h1 {
+        font-size: 30px;
+        line-height: 1.4;
+        text-align: center;
+    }
+
+    .about-sec5-whole p {
+        font-size: 16px;
+        line-height: 25px;
+        text-align: center;
+    }
+
+    .about-sec5-whole p br {
+        display: none;
+    }
+
+
+    /* FOUNDER SECTION - IF USED */
+
+    .founder-whole {
+        margin-left: 5%;
+        margin-right: 5%;
+        padding: 30px 20px;
+    }
+
+    .founder-divide {
+        margin-left: 5%;
+        margin-right: 5%;
+        padding: 25px;
+        gap: 25px;
+    }
+}
 /* =========================================
    ABOUT PAGE - MOBILE RESPONSIVENESS
 ========================================= */

@@ -131,3 +131,246 @@
     text-decoration-style: solid;
 }
 
+
+/* =====================================
+   TABLET RESPONSIVENESS
+   CONTACT SECTION 1
+===================================== */
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+
+    .contact-sec1 {
+        padding: 120px 6% 55px;
+    }
+
+    .get-in-touch {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 35px;
+        width: 100%;
+    }
+
+    .contact-content {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .touch {
+        align-self: flex-start;
+        align-items: center;
+        justify-content: flex-start;
+    }
+
+    .contact-content h1 {
+        font-size: 42px;
+        line-height: 1.2;
+    }
+
+    .contact-content p {
+        font-size: 17px;
+        line-height: 26px;
+    }
+
+    .contact-content p br {
+        display: none;
+    }
+
+    .contact-image {
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+        flex-shrink: 1;
+        box-sizing: border-box;
+    }
+
+    .contact-image img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+        border-radius: 25px;
+    }
+
+
+    .contact-sec2 {
+        padding: 5% 0;
+    }
+
+    .mail-contact {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .contact-grid {
+        padding: 28px 65px 45px;
+    }
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media screen and (max-width: 767px) {
+
+    /* SECTION 1 - HERO */
+
+    .contact-sec1 {
+        padding: 110px 6% 45px;
+    }
+
+    .get-in-touch {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .contact-content {
+        width: 100%;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .touch {
+        align-items: center;
+        justify-content: flex-start;
+    }
+
+    .contact-content h1 {
+        font-size: 34px;
+        line-height: 1.2;
+        margin-top: 20px;
+    }
+
+    .contact-content p {
+        font-size: 16px;
+        line-height: 25px;
+        margin-top: 15px;
+    }
+
+    .contact-content p br {
+        display: none;
+    }
+
+    .contact-image {
+        width: 100%;
+        max-width: 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .contact-image img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        display: block;
+        border-radius: 20px;
+        object-fit: cover;
+    }
+
+
+    /* SECTION 2 - EMAIL */
+
+    .contact-sec2 {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .mail-contact {
+        padding-left: 6%;
+        padding-right: 6%;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .contact-grid {
+        width: 100%;
+        max-width: 350px;
+        box-sizing: border-box;
+        padding: 28px 20px 40px;
+        border-radius: 12px;
+        justify-items: center;
+    }
+
+    .contact-icon {
+        height: 52px;
+        width: 52px;
+        font-size: 23px;
+    }
+
+    .contact-grid h2 {
+        font-size: 18px;
+        margin-top: 16px;
+    }
+
+    .grid-mail {
+        font-size: 14px;
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+}
+
+
+/* =====================================
+   SMALL MOBILE DEVICES
+===================================== */
+
+@media screen and (max-width: 480px) {
+
+    /* SECTION 1 */
+
+    .contact-sec1 {
+        padding-top: 100px;
+        padding-bottom: 35px;
+    }
+
+    .contact-content h1 {
+        font-size: 30px;
+    }
+
+    .contact-content p {
+        font-size: 14px;
+        line-height: 23px;
+    }
+
+    .contact-image {
+        max-width: 320px;
+    }
+
+    .contact-image img {
+        width: 100%;
+        border-radius: 16px;
+    }
+
+
+    /* SECTION 2 */
+
+    .contact-sec2 {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .contact-grid {
+        max-width: 320px;
+        padding: 25px 15px 35px;
+    }
+
+    .contact-grid h2 {
+        font-size: 17px;
+    }
+
+    .grid-mail {
+        font-size: 13px;
+    }
+
+}

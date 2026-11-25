@@ -629,23 +629,41 @@
     }
 }
 
-/* MOBILE RESPONSIVENESS */
-@media screen and (max-width: 767px) {
+/* TABLET RESPONSIVENESS */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
 
     .services-sec1 {
-        padding: 120px 5% 40px;
+        padding: 120px 5% 45px;
     }
 
     .our-services {
+        display: flex;
         flex-direction: column;
-        align-items: center;
-        gap: 30px;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 35px;
+        width: 100%;
     }
 
     .services-content {
-        width: 100%;
+        display: flex;
+        flex-direction: column;
         align-items: flex-start;
+        width: 100%;
     }
+
+    .services-image {
+        width: 100%;
+        max-width: 650px;
+        margin: 0 auto;
+    }
+
+    .services-image img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
 
     .services-content h1 {
         font-size: 36px;
@@ -677,16 +695,22 @@
         padding: 40px 5%;
     }
 
+    
+    /* SERVICES SECTION 2 - TWO CARDS PER ROW */
     .services-grids {
-        grid-template-columns: 1fr;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 20px;
-        margin-top: 25px;
+        width: 100%;
     }
 
     .Featured-cards,
     .No-Featured {
-        padding: 25px 20px;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
     }
+
 
     .Featured-cards h5,
     .No-Featured h5 {
