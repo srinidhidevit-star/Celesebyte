@@ -1761,12 +1761,6 @@ body{
     transform: scale(1);
 }
 
-/* =================================
-   TABLET RESPONSIVE DESIGN
-   768px - 1024px
-================================= */
-
-
 /* =========================================
    TABLET RESPONSIVE DESIGN
    768px - 1024px
@@ -1783,21 +1777,22 @@ body{
         padding-bottom: 55px;
     }
 
-    #homepage {
+    #homepage { 
         display: flex;
-        flex-direction: column;
+        flex-direction: row;
         align-items: flex-start;
         justify-content: center;
         width: 100%;
-        padding-left: 6%;
+        padding-left: 4%;
         padding-right: 6%;
-        gap: 40px;
+        gap: 25px;
         box-sizing: border-box;
     }
 
     .home1 {
-        width: 100%;
-        max-width: 750px;
+        width: 50%;
+        max-width: 50%;
+        min-width: 0;
         align-items: flex-start;
     }
 
@@ -1866,11 +1861,12 @@ body{
     }
 
     .home2 {
-        width: 100%;
-        max-width: 650px;
-        margin: 0 auto;
-        align-items: stretch;
-    }
+        width: 50%;
+        max-width: 50%;
+        min-width: 0;
+        margin: 0;
+        align-items: center;
+    }   
 
     .home21 {
         width: 100%;
@@ -1895,11 +1891,9 @@ body{
     }
 
     .home22 {
-        margin-top: -35px;
-        margin-left: 5%;
-        margin-right: 35%;
-        position: relative;
-        z-index: 2;
+        margin-top: 15px;
+        margin-left: 0;
+        margin-right: 0;
     }
 
 
