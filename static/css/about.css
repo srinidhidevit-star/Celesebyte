@@ -359,22 +359,27 @@
 ========================================= */
 
 @media screen and (min-width: 768px) and (max-width: 1024px) {
-
-    /* SECTION 1 - ABOUT US */
+    
+    /* SECTION 1 - ABOUT US: TABLET */
 
     .about-sec1 {
         padding: 120px 5% 55px;
     }
 
     .what-we-are {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: center;
         gap: 35px;
+        width: 100%;
     }
 
     .about-content {
         width: 100%;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
         align-items: flex-start;
     }
 
@@ -386,11 +391,13 @@
     .about-content h1 {
         font-size: 42px;
         line-height: 1.2;
+        margin-top: 20px;
     }
 
     .about-content p {
         font-size: 17px;
         line-height: 26px;
+        overflow-wrap: break-word;
     }
 
     .about-content p br {
@@ -399,17 +406,21 @@
 
     .about-image {
         width: 100%;
-        max-width: 550px;
-        margin: 0 auto;
+        min-width: 0;
+        max-width: none;
+        margin: 0;
         overflow: hidden;
+        border-radius: 24px;
     }
 
     .about-image img {
         display: block;
         width: 100%;
-        max-width: 550px;
+        max-width: 100%;
         height: auto;
+        object-fit: contain;
     }
+
 
 
     /* SECTION 2 - ENGINEER-LED IT */
@@ -576,6 +587,31 @@
         gap: 25px;
     }
 }
+
+
+/* Smaller tablets - iPad Mini portrait */
+
+@media screen and (min-width: 768px) and (max-width: 850px) {
+
+    .about-sec1 {
+        padding: 110px 4% 45px;
+    }
+
+    .what-we-are {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+        gap: 22px;
+    }
+
+    .about-content h1 {
+        font-size: 34px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+        line-height: 23px;
+    }
+}
+
 /* =========================================
    ABOUT PAGE - MOBILE RESPONSIVENESS
 ========================================= */
@@ -768,5 +804,167 @@
     .about-sec5-whole a {
         align-self: center;
         text-align: center;
+    }
+}
+
+
+/* iPad Pro 13-inch and larger tablets */
+
+@media screen and (min-width: 1025px) and (max-width: 1400px) {
+
+    .about-sec1 {
+        padding: 130px 6% 65px;
+    }
+
+    .what-we-are {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: center;
+        gap: 45px;
+        width: 100%;
+    }
+
+    .about-content {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .about-content h1 {
+        font-size: 48px;
+        line-height: 1.2;
+    }
+
+    .about-content p {
+        font-size: 18px;
+        line-height: 28px;
+    }
+
+    .about-content p br {
+        display: none;
+    }
+
+    .about-image {
+        width: 100%;
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    .about-image img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+        object-fit: contain;
+    }
+}
+
+/* iPad Pro 13-inch - SECTION 2 */
+
+@media screen and (min-width: 1025px) and (max-width: 1400px) {
+
+    .about-sec2 {
+        padding: 65px 6%;
+    }
+
+    .about-sec2-whole {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+        align-items: center;
+        gap: 45px;
+        width: 100%;
+    }
+
+    .normal-content {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .normal-content h3 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .about-sec2-p,
+    .about-sec2-p2 {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    .about-sec2-p br,
+    .about-sec2-p2 br,
+    .color-content-p br {
+        display: none;
+    }
+
+    .list-items {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 20px;
+        row-gap: 12px;
+    }
+
+    .list-items li {
+        font-size: 14px;
+        min-width: 0;
+    }
+
+    .color-content {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        margin: 0;
+        padding: 30px;
+    }
+
+    .color-content h3 {
+        font-size: 25px;
+    }
+
+    .color-content-p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+}
+
+/* iPad Pro 13-inch - SECTION 3 */
+
+@media screen and (min-width: 1025px) and (max-width: 1400px) {
+
+    .about-sec3 {
+        padding: 45px 0;
+    }
+
+    .about-sec3-whole {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 20px;
+        padding-left: 6%;
+        padding-right: 6%;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .sec3-items {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        min-width: 0;
+    }
+
+    .sec3-icons {
+        font-size: 30px;
+    }
+
+    .sec3-items h1 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .sec3-items p {
+        font-size: 14px;
+        line-height: 22px;
+        text-align: center;
+        overflow-wrap: break-word;
     }
 }
